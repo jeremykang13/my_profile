@@ -73,6 +73,10 @@ const PROJECT_MEDIA = {
   "soonhari-na-channel": [
     { at: 2, blocks: [{ img: "assets/projects/media/soonhari-na-channel_01.jpg", alt: "순하리 채널 장표: 콘텐츠 기획 방향 (블러 처리)" }, { img: "assets/projects/media/soonhari-na-channel_02.jpg", alt: "순하리 채널 장표: 콘텐츠 카테고리 (블러 처리)" }] },
     { at: 6, blocks: [{ img: "assets/projects/media/soonhari-na-channel_03.jpg", alt: "순하리 채널 장표: 운영 성과 (블러 처리)" }] },
+    { at: 9, blocks: [{ gallery: [{ img: "assets/projects/media/soonhari-na-channel_04.jpg", alt: "Christmas plan with Soonhari", cap: "Christmas plan with Soonhari", url: "https://www.instagram.com/p/DScHNpLjA5F/" }, { img: "assets/projects/media/soonhari-na-channel_05.jpg", alt: "Soup Season", cap: "Soup Season", url: "https://www.instagram.com/p/DSR0AoADeIi/" }] }] },
+    { at: 12, blocks: [{ gallery: [{ img: "assets/projects/media/soonhari-na-channel_06.jpg", alt: "Medusa Game", cap: "Medusa Game", url: "https://www.instagram.com/p/DMr6TNjJdU5/" }, { img: "assets/projects/media/soonhari-na-channel_07.jpg", alt: "Girls Sleepover", cap: "Girls Sleepover", url: "https://www.instagram.com/p/DOGBPS4DIK1/" }] }] },
+    { at: 15, blocks: [{ gallery: [{ img: "assets/projects/media/soonhari-na-channel_08.jpg", alt: "Us as kids", cap: "Us as kids", url: "https://www.instagram.com/p/DTSLwlSkYSQ/" }, { img: "assets/projects/media/soonhari-na-channel_09.jpg", alt: "Iphone storage full", cap: "Iphone storage full", url: "https://www.instagram.com/p/DS4b0hhE4Yg/" }] }] },
+    { at: 18, blocks: [{ gallery: [{ img: "assets/projects/media/soonhari-na-channel_10.jpg", alt: "Collaboration with Jumybear", cap: "Jumybear", url: "https://www.instagram.com/p/DN4LdgaYuja/" }, { img: "assets/projects/media/soonhari-na-channel_11.jpg", alt: "Collaboration with theyanmark", cap: "theyanmark", url: "https://www.instagram.com/p/DPU-7WREWyN/" }] }] },
   ],
   "jinro-sea-channel": [
     { at: 3, blocks: [{ img: "assets/projects/media/jinro-sea-channel_01.jpg", alt: "진로 동남아 장표: 기획 방향 (블러 처리)" }, { img: "assets/projects/media/jinro-sea-channel_02.jpg", alt: "진로 동남아 장표: Scene Signature (블러 처리)" }] },
